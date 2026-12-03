@@ -7,7 +7,16 @@ import { nyRegions } from "./regions";
 
 export type PageSection =
   | { kind: "prose"; eyebrow: string; heading: string; paragraphs: string[] }
-  | { kind: "list"; eyebrow: string; heading: string; intro?: string; items: string[]; columns?: 1 | 2 }
+  | {
+      kind: "list";
+      eyebrow: string;
+      heading: string;
+      intro?: string;
+      /** Optional short line just above the bullet points, e.g. "It can look like:" */
+      listIntro?: string;
+      items: string[];
+      columns?: 1 | 2;
+    }
   | { kind: "pairs"; eyebrow: string; heading: string; intro?: string; items: { title: string; body: string }[] }
   | { kind: "quote"; text: string; followUp: string }
   | { kind: "outOfNetwork" }
@@ -63,16 +72,17 @@ export const adhdPage: PageContent = {
     {
       kind: "list",
       eyebrow: "ADHD at work",
-      heading: "Capable, and exhausted from compensating.",
+      heading: "Working twice as hard to produce half as much.",
       intro:
-        "Many of my clients are bright, accomplished professionals who have spent years wondering why everyday tasks seem harder for them than for everyone else. It might look like:",
+        "It seems like you put in twice as much effort to convince yourself to start or finish a task as your colleagues do. And then you might miss a deadline, pull an overnight, or otherwise finish in a non-planned way.",
+      listIntro: "ADHD at work can look like:",
       items: [
-        "Running late, or working late to make up for lost hours during the day",
-        "Putting off the important project until the deadline forces it",
-        "An inbox and to-do list that never get smaller",
-        "Staying on top of everything at work, then having nothing left at home",
-        "Strong performance reviews alongside a constant fear of being found out",
-        "Decision fatigue, procrastination, and difficulty getting started",
+        "Working evenings or overnight to make up for not working during the day",
+        "Putting off long-term projects until right up to the deadline, and stressing when someone checks in on the status of it halfway through",
+        "Playing whack-a-mole with an inbox that never seems to get smaller",
+        "Strong performance reviews and a constant fear of being “found out”",
+        "Living for weekends and vacations, then feeling guilty while on one and not being able to relax",
+        "Feeling irritable, guilty, and frustrated and taking that out on loved ones",
       ],
       columns: 2,
     },

@@ -124,6 +124,9 @@ function SectionRenderer({ section, index, tone }: { section: PageSection; index
           <div className="mt-10 grid md:grid-cols-12 md:gap-8">
             <div className="md:col-span-9 md:col-start-4">
               {section.intro && <p className="max-w-[62ch] text-lead text-ink-muted">{section.intro}</p>}
+              {section.listIntro && (
+                <p className={`max-w-[62ch] font-semibold text-ink ${section.intro ? "mt-6" : ""}`}>{section.listIntro}</p>
+              )}
               <ul className={`mt-8 grid gap-x-10 ${section.columns === 2 ? "md:grid-cols-2" : ""}`}>
                 {section.items.map((item) => (
                   <li key={item} className="flex min-w-0 gap-3 border-t border-line py-4 text-ink">
