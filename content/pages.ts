@@ -441,9 +441,9 @@ export const aboutPage: PageContent = {
     {
       kind: "photos",
       eyebrow: "My officemates",
-      heading: "The rest of the team.",
+      heading: "The rest of my team.",
       caption:
-        "One supervises from the top of the cat tree. The other handles building security. Neither has ever shown up on time to a meeting, but they make excellent company on long days.",
+        "They mostly nap on the job, but they may stop by for an occasional visit. Their work-life balance is impeccable.",
       images: [
         {
           src: "/images/officemate-tabby-full.jpg",
