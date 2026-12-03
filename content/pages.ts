@@ -403,9 +403,9 @@ export const aboutPage: PageContent = {
   breadcrumb: "About",
   hero: {
     eyebrow: "About Tanya",
-    heading: "I know the pace, because I’ve kept it.",
+    heading: "I know the pace because I’ve kept it myself.",
     lead:
-      "I help adults who feel overwhelmed by the competing demands of work and family, ADHD, anxiety, burnout, or depression. My work is strengths-based and individualized, and it supports both emotional insight and practical change.",
+      "I help adults who feel overwhelmed by the competing demands of work and family, ADHD, anxiety, burnout, or depression. Many of my clients work in high-pressure fields and struggle to keep up or feel satisfied by the life for which they have worked so hard. Together, we can identify your values and your priorities. We can put you back into the driver’s seat of your life.",
     portraitVariant: "seated",
   },
   sections: [
