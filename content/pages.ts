@@ -422,10 +422,10 @@ export const aboutPage: PageContent = {
     {
       kind: "prose",
       eyebrow: "Before I was a therapist",
-      heading: "From BigLaw to clinical social work.",
+      heading: "From BigLaw to therapy.",
       paragraphs: [
-        "Before becoming a therapist, I practiced as a BigLaw attorney in New York City. That experience gave me firsthand insight into the pressures of high-achieving environments.",
-        "My own experiences with ADHD, burnout, and becoming a parent deepened my understanding of how internal and external pressures can affect well-being. Together, they shaped my commitment to practical, compassionate, evidence-based care.",
+        "Before becoming a therapist, I practiced as an attorney at a large law firm in New York City. I remember often contemplating this popular quote: “Be careful what you set your heart upon–for it will surely become yours” (often attributed to James Baldwin or Ralph Waldo Emerson). Many of us are raised to reach for the top, and it is only once we approach or reach it that we question why we did so. Are we happy? Is this all there is? Why do the days blend together? Our elevator pitch of our life is great and our holiday cards might tout perfection, so why doesn’t it feel that way daily?",
+        "My own experiences with ADHD, burnout, and becoming a parent led to my career transition. As a therapist, I am committed to helping working professionals identify their goals and reexamine their approaches to their lives. I believe if we are working this hard, we should feel satisfied and enriched by our day-to-day lives.",
       ],
     },
     { kind: "credentials", eyebrow: "Training and license", heading: "Education and credentials." },
