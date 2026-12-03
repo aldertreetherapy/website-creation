@@ -432,7 +432,7 @@ export const aboutPage: PageContent = {
     {
       kind: "prose",
       eyebrow: "Cultural humility",
-      heading: "Your whole self is welcome here.",
+      heading: "Your culture is welcome here.",
       paragraphs: [
         "Our cultures are inseparable from who we are. The communities in which we grew up and live are tied to our mental health. Our understanding of who we are and of what mental health is or should be is also culturally informed.",
         "As an immigrant from a non-western country, I can deeply empathize with the code-switching experience many multicultural clients have. I am committed to constantly educating myself on cultural differences and respecting and honoring the traditions important to my clients. Even if you didn’t grow up allowed to talk about “mental health,” you are welcome here.",
