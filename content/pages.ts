@@ -470,7 +470,7 @@ export const aboutPage: PageContent = {
   ],
   closing: {
     heading: "Let’s talk.",
-    body: "A free consultation is a chance to ask questions and see whether we’re a good fit.",
+    body: "A free consultation is a chance to share what brings you to therapy, ask questions, and see if we’re a good fit.",
   },
   related: [{ label: "My approach", href: "/approach" }],
 };
