@@ -89,10 +89,10 @@ export const adhdPage: PageContent = {
     {
       kind: "prose",
       eyebrow: "More than attention",
-      heading: "ADHD is about executive functioning.",
+      heading: "ADHD is about executive dysfunction and emotional dysregulation.",
       paragraphs: [
-        "Skills like planning, prioritizing, organizing, starting tasks, managing time, regulating emotions, and following through can all be affected. In a demanding job, those gaps get filled with willpower, long hours, and anxiety, until that stops working.",
-        "These challenges often lead to burnout, shame, and self-doubt. That’s why our work addresses both the practical side of ADHD and the way it has shaped how you see yourself.",
+        "ADHD affects more than just the practical elements of a day. There are the well-known executive functioning difficulties, including difficulty planning, prioritizing, organizing, starting tasks, managing time, and staying focused. There are also the emotional effects of those: feeling guilty, anxious, irritable, depressed, frustrated, or hopeless. And there is the emotional dysregulation piece, which can lead to social anxiety, rumination, and difficulty with making or keeping friends.",
+        "ADHD that isn’t managed can often lead to burnout, shame, and low self-esteem. I believe in a holistic therapy approach that addresses all angles: practical skills to deal with executive functioning issues, emotional regulation skills, distress tolerance skills, and a long-term goal of improving not only functioning but also self-esteem.",
       ],
     },
     {
