@@ -415,8 +415,8 @@ export const aboutPage: PageContent = {
       eyebrow: "Who I work with",
       heading: "Bright, capable people carrying a lot.",
       paragraphs: [
-        "Many of my clients are accomplished professionals who have spent years wondering why everyday tasks seem so much harder for them than for everyone else. Many are parents trying to meet the demands of a serious career and a family at the same time.",
-        "I have a particular interest in helping adults with ADHD understand how executive functioning challenges affect their work, relationships, parenting, and self-esteem.",
+        "My clients often wish there were more than 24 hours in a day. They try to squeeze everything–a demanding job, kids, a social life, exercise–into too little time and end up feeling frustrated. They dislike the way their schedule causes them to feel irritated, anxious, and guilty, but they do not see a way to change things.",
+        "I have a particular passion for helping adults with ADHD understand the way their brain works. With my clients with ADHD, we work on skills and strategies focused on executive functioning and emotional regulation in many domains, including work, home life, and social activities.",
       ],
     },
     {
