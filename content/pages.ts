@@ -55,9 +55,9 @@ export const adhdPage: PageContent = {
   breadcrumb: "ADHD",
   hero: {
     eyebrow: "Therapy for adults with ADHD",
-    heading: "When the job demands more than your systems can carry.",
+    heading: "You’re bright and talented, but you can never seem to put in the effort.",
     lead:
-      "You know what you need to do, and you very much want to do it, but you can’t seem to get yourself to do it consistently. I help professionals with ADHD build systems that fit how their brains work, and untangle the stress and self-doubt that years of extra effort can leave behind.",
+      "You know what you need to do, and you very much want to do it, but sometimes it seems like you physically cannot get up from bed, open your computer, or start a task. Even once started, any obstacle you encounter leads you to take a break and not resume. Your brain replays interactions over and over, cringing at what you said or did or how many times you overshared or interrupted. It doesn’t have to be this way. You can improve both your functioning and the way you feel about yourself.",
   },
   sections: [
     {
