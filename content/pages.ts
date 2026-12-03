@@ -462,9 +462,9 @@ export const aboutPage: PageContent = {
     {
       kind: "prose",
       eyebrow: "What I hope for my clients",
-      heading: "Grounded, capable, and living by your values.",
+      heading: "Meaningful and sustainable change.",
       paragraphs: [
-        "My style emphasizes self-understanding, skill-building, and meaningful, sustainable change. My goal is to help you feel more grounded and capable, so you can lead a life that aligns with what matters to you.",
+        "I believe we can make lasting and impactful changes to the way you live. We can empower you with tools, make changes to your environment, and achieve short-term objectives that propel you to reach long-term goals.",
       ],
     },
   ],
