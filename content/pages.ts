@@ -416,7 +416,7 @@ export const aboutPage: PageContent = {
       heading: "Bright, capable people carrying a lot.",
       paragraphs: [
         "My clients often wish there were more than 24 hours in a day. They try to squeeze everything–a demanding job, kids, a social life, exercise–into too little time and end up feeling frustrated. They dislike the way their schedule causes them to feel irritated, anxious, and guilty, but they do not see a way to change things.",
-        "I have a particular passion for helping adults with ADHD understand the way their brain works. With my clients with ADHD, we work on skills and strategies focused on executive functioning and emotional regulation in many domains, including work, home life, and social activities.",
+        "I have a particular passion for helping adults with ADHD understand the way their brain works. With my clients who have ADHD, we work on skills and strategies focused on executive functioning and emotional regulation in many domains, including work, home life, and social activities.",
       ],
     },
     {
