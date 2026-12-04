@@ -98,31 +98,27 @@ export const adhdPage: PageContent = {
     {
       kind: "pairs",
       eyebrow: "What we work on",
-      heading: "Practical systems and the patterns underneath them.",
+      heading: "The practical and the emotional.",
       items: [
         {
-          title: "Routines that fit your brain",
-          body: "Building realistic planning and daily structure, instead of borrowing systems designed for someone else.",
+          title: "Changing the environment",
+          body: "We’ll examine what changes we can make that affect the way your brain works.",
         },
         {
-          title: "Big projects, smaller steps",
-          body: "Breaking overwhelming work into manageable pieces, and finding ways to start.",
+          title: "Teaching executive functioning strategies",
+          body: "We’ll examine what works best and what strategies we can employ to work with your brain.",
         },
         {
-          title: "Time and priorities",
-          body: "Improving time management and reducing procrastination and decision fatigue.",
-        },
-        {
-          title: "Emotional regulation",
-          body: "Handling frustration and overwhelm at work and at home.",
-        },
-        {
-          title: "Perfectionism and self-esteem",
-          body: "Loosening the habits of overpreparing and self-criticism that often grow up around ADHD.",
+          title: "Perfectionism",
+          body: "We’ll chip away at old frameworks and habits that don’t serve you.",
         },
         {
           title: "Relationships and family",
-          body: "Understanding how executive functioning affects your relationships, parenting, and household.",
+          body: "We’ll understand how ADHD affects your relationships and how you want to show up moving forward.",
+        },
+        {
+          title: "Self-esteem, anxiety, and depression",
+          body: "We’ll look at how ADHD symptoms ricochet and affect each area of your life. We’ll do the work to decrease distress and develop peace.",
         },
       ],
     },
