@@ -136,11 +136,11 @@ export const adhdPage: PageContent = {
     },
     {
       kind: "prose",
-      eyebrow: "One person for the whole picture",
-      heading: "Practical strategies and the emotional work, together.",
+      eyebrow: "One person for accountability and therapeutic care",
+      heading: "The executive functioning skills and the emotional work, intertwined.",
       paragraphs: [
-        "You might wonder whether you need one person for the practical side of ADHD and another for the emotional side. In my experience, the two can’t be separated. The guilt over what didn’t get done, the anxiety about impending tasks, and the self-doubt that builds over years are part of the same cycle as the executive dysfunction itself.",
-        "That’s why my approach combines teaching executive functioning skills and strategies with therapy, in the same sessions. I don’t believe in one-size-fits-all productivity advice. We experiment, adjust, and keep what works, while working through what’s been making it hard.",
+        "Many wonder if they need both an executive functioning coach and a therapist. In my experience, it is hard to separate executive dysfunction from the emotional havoc it can wreak on you. You cannot separate the procrastination over impending tasks from the sense of anxiety, guilt, and hopelessness that can inspire. The work on both fronts is inextricably linked.",
+        "That’s why I take the unique approach of teaching practical skills while also addressing the emotional impact of ADHD. Each session might look a bit different depending on your needs at the time. There is no one-size-fits-all. We experiment with strategies and adjust based on what works best for you.",
       ],
     },
     {
