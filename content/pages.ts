@@ -120,6 +120,10 @@ export const adhdPage: PageContent = {
           title: "Self-esteem, anxiety, and depression",
           body: "We’ll look at how ADHD symptoms ricochet and affect each area of your life. We’ll do the work to decrease distress and develop peace.",
         },
+        {
+          title: "The short- and the long-term",
+          body: "We’ll build momentum by achieving small objectives that lead to long-term goals.",
+        },
       ],
     },
     {
