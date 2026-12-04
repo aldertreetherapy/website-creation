@@ -128,11 +128,10 @@ export const adhdPage: PageContent = {
     },
     {
       kind: "prose",
-      eyebrow: "Diagnosed as an adult, or still wondering",
-      heading: "You don’t need a diagnosis to start.",
+      eyebrow: "Diagnosed as an adult or suspect you might have ADHD",
+      heading: "You don’t need a diagnosis to begin.",
       paragraphs: [
-        "More than half of U.S. adults with ADHD were diagnosed as adults, according to the CDC. If you’re wondering whether ADHD explains what you’ve been experiencing, we’ll look at your history and goals together and decide whether pursuing a formal evaluation would be useful.",
-        "A diagnosis can be a helpful tool for insight. It doesn’t define who you are.",
+        "Together, we can explore if an ADHD diagnosis and formal evaluation would be helpful for you. But, your symptoms do not vanish even if the answer is “no.” We’ll work together to address what brings you to therapy.",
       ],
     },
     {
