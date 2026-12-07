@@ -123,7 +123,7 @@ export const articles: Article[] = [
   },
   {
     slug: "is-adhd-an-evolutionarily-adaptive-trait",
-    title: "Is ADHD an evolutionarily adaptive trait?",
+    title: "Is ADHD an Evolutionarily Adaptive Trait?",
     description:
       "Why people with ADHD can be remarkably good at some things and struggle with others, what the evolutionary theory of ADHD suggests, and how therapy helps in the modern world.",
     category: "ADHD",
