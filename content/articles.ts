@@ -41,25 +41,25 @@ export const articles: Article[] = [
         ],
       },
       {
-        heading: "We can include children in our errands and chores",
+        heading: "We can include children in our errands and chores.",
         paragraphs: [
           "The first step to this, of course, is accepting that doing the laundry with your child will be messier and take longer than it would for you alone. Going to the post office will take longer and will involve more steps. But, putting off all tasks like dishes and grocery shopping until you have childcare or your child is asleep is a recipe for burn out. You do not need to include your child in every adult errand and chore, but it is worth asking what you can check off your list at the same time as caring for your child. Maybe that means skipping library music time in favor of going to drop off a package. Maybe that means having your child “help” you prepare lunch by chopping a cucumber rather than both of you building with blocks. Research shows that children benefit from being included in adult tasks.{{1}} You benefit from a shorter to-do list in your free time. What can come off your plate while you are with your children?",
         ],
       },
       {
-        heading: "We can model emotional regulation",
+        heading: "We can model emotional regulation.",
         paragraphs: [
           "What would you ask your child to do when they are feeling angry or frustrated? Would you coach them through taking deep breaths,{{2}} ask them to do box breathing,{{3}} tell them to try muscle relaxation,{{4}} try the 5-4-3-2-1 calming method,{{5}} give them exposure to cold water,{{6}} or tell them to name what they are feeling?{{7}} All of these methods, somatic and cognitive, have been shown to help us regulate and calm our nervous systems. Sometimes, we need to take a break alone and do them ourselves. But if it is accessible, let’s talk through this and model it for our children. Try this: “I’m feeling frustrated right now. I’m going to try taking deep breaths to see if that will help me feel less frustrated. Would you like to join me?” Or try this: “I’m feeling angry. I’m going to try something called the 5-4-3-2-1 method. You can do it with me if you’d like to.” Children will learn from what you do much more so than from what you say.{{8}}{{9}}",
         ],
       },
       {
-        heading: "We can apologize, even when it seems too late",
+        heading: "We can apologize, even when it seems too late.",
         paragraphs: [
           "Every parent has moments they regret. Every parent has felt overwhelmed and wished they could take back a word or action. It’s never too late to apologize, even if it feels like it is. You can always model to your children what you would like for them to do as well. For example, “I want to apologize for what I said yesterday. I know it’s a day later, and everything is calmer now, but I still want to say I’m sorry for what I said yesterday. I was angry, and I yelled. I should have taken some time to calm down first and then spoken to you. I will do my best to do that differently next time. It wasn’t your fault that I yelled. I’m sorry.” Show your children what an apology looks like. Show them that it’s better late than never.",
         ],
       },
       {
-        heading: "We can spend our scarce free time on true self-care",
+        heading: "We can spend our scarce free time on true self-care.",
         paragraphs: [
           "Somewhere in the discourse, self-care has become synonymous with a spa day or with spending money. The reality is that taking care of your own needs is something you already do to some extent, and it doesn’t need to look like a complicated regimen. Taking care of your needs means prioritizing getting consistent sleep and enough sleep, eating enough and eating nutritious food, moving your body–both aerobically and for strength, spending time outdoors, and socializing with people who give you a sense of belonging and community.{{10}}{{11}}{{12}}{{13}} You do not need to do all of these perfectly. Improving any of them will improve your mood and lessen your overwhelm. Do what you can when you can and forgive yourself when you slip. Parenting is a marathon, not a sprint.",
           "In case this reads like another list of to-dos, you should also know one more thing: your trying is already a large step in the right direction. You do not need to be perfect. You just need to be a good enough parent. Most likely, you already are.",
