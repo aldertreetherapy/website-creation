@@ -25,6 +25,103 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "how-to-be-less-irritable-with-your-children",
+    title: "How to Be Less Irritable with Your Children",
+    description:
+      "Practical ways for busy parents to snap less: letting go of perfection, bringing kids along on chores, modeling calming skills out loud, repairing with an apology, and real self-care.",
+    category: "Working parents",
+    published: "2026-12-07",
+    readingMinutes: 5,
+    sections: [
+      {
+        paragraphs: [
+          "We’ve all heard the advice: you cannot pour from an empty cup, put on your own oxygen mask first, self-care is important. It’s one thing to want to implement it and another thing to know how to do so.",
+          "As a parent, you wear multiple hats each day. You might be the cook, the chauffeur, the entertainer, the coordinator, the administrator, the doctor, and so on. How, when you are supposed to be all things to all people all the time, are you ever meant to relax enough to model the emotional regulation you wish to model for your children? How are you meant to make space to meditate and journal when your child awakens before the sun? And if you do not make time to do so, how can you stop snapping at your children out of anger and chastising yourself for it?",
+          "First, we must accept that trade-offs are necessary. It’s a hard truth to swallow. You cannot make a perfectly balanced dinner for your child every day, provide an enriching environment 24/7, work your full or part-time job or take care of your home, clean up each mess, and follow each parenting recommendation every day. Some days will look better than others. Some days you’ll be sick. Some days you won’t have slept well. Some children are pickier than others. Sometimes you’ll order a pizza. The sooner you can accept that perfection is unattainable, the sooner you can forgive yourself for being human and try for “good enough.” That can look differently for everyone: it can look like watching a movie together even though you haven’t read to your child like you planned. It can look like raiding the fridge for cheese slices and grapes instead of chopping onions for the dinner you had planned. It can look like making a bigger mess instead of tidying up. Each time you let go of an expectation that would otherwise overwhelm you, you give your nervous system a chance to recover.",
+        ],
+      },
+      {
+        heading: "We can include children in our errands and chores",
+        paragraphs: [
+          "The first step to this, of course, is accepting that doing the laundry with your child will be messier and take longer than it would for you alone. Going to the post office will take longer and will involve more steps. But, putting off all tasks like dishes and grocery shopping until you have childcare or your child is asleep is a recipe for burn out. You do not need to include your child in every adult errand and chore, but it is worth asking what you can check off your list at the same time as caring for your child. Maybe that means skipping library music time in favor of going to drop off a package. Maybe that means having your child “help” you prepare lunch by chopping a cucumber rather than both of you building with blocks. Research shows that children benefit from being included in adult tasks.{{1}} You benefit from a shorter to-do list in your free time. What can come off your plate while you are with your children?",
+        ],
+      },
+      {
+        heading: "We can model emotional regulation",
+        paragraphs: [
+          "What would you ask your child to do when they are feeling angry or frustrated? Would you coach them through taking deep breaths,{{2}} ask them to do box breathing,{{3}} tell them to try muscle relaxation,{{4}} try the 5-4-3-2-1 calming method,{{5}} give them exposure to cold water,{{6}} or tell them to name what they are feeling?{{7}} All of these methods, somatic and cognitive, have been shown to help us regulate and calm our nervous systems. Sometimes, we need to take a break alone and do them ourselves. But if it is accessible, let’s talk through this and model it for our children. Try this: “I’m feeling frustrated right now. I’m going to try taking deep breaths to see if that will help me feel less frustrated. Would you like to join me?” Or try this: “I’m feeling angry. I’m going to try something called the 5-4-3-2-1 method. You can do it with me if you’d like to.” Children will learn from what you do much more so than from what you say.{{8}}{{9}}",
+        ],
+      },
+      {
+        heading: "We can apologize, even when it seems too late",
+        paragraphs: [
+          "Every parent has moments they regret. Every parent has felt overwhelmed and wished they could take back a word or action. It’s never too late to apologize, even if it feels like it is. You can always model to your children what you would like for them to do as well. For example, “I want to apologize for what I said yesterday. I know it’s a day later, and everything is calmer now, but I still want to say I’m sorry for what I said yesterday. I was angry, and I yelled. I should have taken some time to calm down first and then spoken to you. I will do my best to do that differently next time. It wasn’t your fault that I yelled. I’m sorry.” Show your children what an apology looks like. Show them that it’s better late than never.",
+        ],
+      },
+      {
+        heading: "We can spend our scarce free time on true self-care",
+        paragraphs: [
+          "Somewhere in the discourse, self-care has become synonymous with a spa day or with spending money. The reality is that taking care of your own needs is something you already do to some extent, and it doesn’t need to look like a complicated regimen. Taking care of your needs means prioritizing getting consistent sleep and enough sleep, eating enough and eating nutritious food, moving your body–both aerobically and for strength, spending time outdoors, and socializing with people who give you a sense of belonging and community.{{10}}{{11}}{{12}}{{13}} You do not need to do all of these perfectly. Improving any of them will improve your mood and lessen your overwhelm. Do what you can when you can and forgive yourself when you slip. Parenting is a marathon, not a sprint.",
+          "In case this reads like another list of to-dos, you should also know one more thing: your trying is already a large step in the right direction. You do not need to be perfect. You just need to be a good enough parent. Most likely, you already are.",
+        ],
+      },
+    ],
+    notes: [
+      {
+        citation: "Tepper, D. L., Howell, T. J., & Bennett, P. C. (2022). Executive functions and household chores: Does engagement in chores predict children’s cognition? Australian Occupational Therapy Journal, 69(5), 585–598. (Children who did more chores had better working memory and inhibition. The study shows a link, not proof that chores cause the benefit.)",
+        url: "https://doi.org/10.1111/1440-1630.12822",
+      },
+      {
+        citation: "Cleveland Clinic. (n.d.). Diaphragmatic breathing. (Step-by-step instructions for deep “belly” breathing.)",
+        url: "https://my.clevelandclinic.org/health/articles/9445-diaphragmatic-breathing",
+      },
+      {
+        citation: "Cleveland Clinic. (2021, August 17). How box breathing can help you destress.",
+        url: "https://health.clevelandclinic.org/box-breathing-benefits",
+      },
+      {
+        citation: "Cleveland Clinic. (n.d.). Everything you need to know about progressive muscle relaxation.",
+        url: "https://health.clevelandclinic.org/progressive-muscle-relaxation-pmr",
+      },
+      {
+        citation: "Cleveland Clinic. (2026, August 19). A step-by-step look at the 5-4-3-2-1 grounding technique.",
+        url: "https://health.clevelandclinic.org/54321-grounding-technique",
+      },
+      {
+        citation: "Ochsner Health. (n.d.). Mammalian dive reflex: A cool way to reduce stress, anxiety and panic attacks. (Explains the dive reflex and how to use cold water on the face.)",
+        url: "https://blog.ochsner.org/articles/mammalian-dive-reflex-a-cool-way-to-reduce-stress-anxiety-and-panic-attacks/",
+      },
+      {
+        citation: "Greater Good in Action, Greater Good Science Center, UC Berkeley. (n.d.). Naming your emotions.",
+        url: "https://ggia.berkeley.edu/practice/naming_your_emotions",
+      },
+      {
+        citation: "Corriveau, K. H., Min, G., Chin, J., & Doan, S. (2016). Do as I do, not as I say: Actions speak louder than words in preschoolers learning from others. Journal of Experimental Child Psychology, 143, 179–187. (About children copying an adult’s self-regulation strategies.)",
+        url: "https://doi.org/10.1016/j.jecp.2015.10.006",
+      },
+      {
+        citation: "Morris, A. S., Silk, J. S., Steinberg, L., Myers, S. S., & Robinson, L. R. (2007). The role of the family context in the development of emotion regulation. Social Development, 16(2), 361–388.",
+        url: "https://doi.org/10.1111/j.1467-9507.2007.00389.x",
+      },
+      {
+        citation: "Firth, J., Solmi, M., Wootton, R. E., Vancampfort, D., Schuch, F. B., Hoare, E., Gilbody, S., Torous, J., Teasdale, S. B., Jackson, S. E., Smith, L., Eaton, M., Jacka, F. N., Veronese, N., Marx, W., Ashdown-Franks, G., Siskind, D., Sarris, J., Rosenbaum, S., Carvalho, A. F., & Stubbs, B. (2020). A meta-review of “lifestyle psychiatry”: The role of exercise, smoking, diet and sleep in the prevention and treatment of mental disorders. World Psychiatry, 19(3), 360–380. (Sleep, food, and exercise.)",
+        url: "https://doi.org/10.1002/wps.20773",
+      },
+      {
+        citation: "Gordon, B. R., McDowell, C. P., Hallgren, M., Meyer, J. D., Lyons, M., & Herring, M. P. (2018). Association of efficacy of resistance exercise training with depressive symptoms: Meta-analysis and meta-regression analysis of randomized clinical trials. JAMA Psychiatry, 75(6), 566–576. (Strength training.)",
+        url: "https://doi.org/10.1001/jamapsychiatry.2018.0572",
+      },
+      {
+        citation: "White, M. P., Alcock, I., Grellier, J., Wheeler, B. W., Hartig, T., Warber, S. L., Bone, A., Depledge, M. H., & Fleming, L. E. (2019). Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Scientific Reports, 9, 7730. (Time outdoors.)",
+        url: "https://doi.org/10.1038/s41598-019-44097-3",
+      },
+      {
+        citation: "Wickramaratne, P. J., Yangchen, T., Lepow, L., et al. (2022). Social connectedness as a determinant of mental health: A scoping review. PLOS ONE, 17(10), e0275004. (Social connection and belonging.)",
+        url: "https://doi.org/10.1371/journal.pone.0275004",
+      },
+    ],
+  },
+  {
     slug: "is-adhd-an-evolutionarily-adaptive-trait",
     title: "Is ADHD an evolutionarily adaptive trait?",
     description:
