@@ -298,7 +298,7 @@ export const faqs = [
   {
     id: "medication",
     q: "Do you prescribe ADHD medication?",
-    a: "No. I’m a therapist, not a prescriber. If you take ADHD medication or are considering it, you’d work with a psychiatrist or other prescriber for that. If you’re comfortable with it, and you sign a HIPAA release allowing me to speak with your prescriber, I’ll communicate with them so we can coordinate your care and better address your needs.",
+    a: "No, only a licensed prescriber (psychiatrist or nurse practitioner, for example) can prescribe medication. I can connect you with prescribers, coordinate treatment with your prescriber, and help you track your symptoms and side effects on medication to report back to your prescriber.",
   },
   {
     id: "employer",
