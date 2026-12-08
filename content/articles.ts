@@ -35,8 +35,8 @@ export const articles: Article[] = [
     sections: [
       {
         paragraphs: [
-          "We’ve all heard the advice: you cannot pour from an empty cup, put on your own oxygen mask first, self-care is important. It’s one thing to want to implement it and another thing to know how to do so.",
           "As a parent, you wear multiple hats each day. You might be the cook, the chauffeur, the entertainer, the coordinator, the administrator, the doctor, and so on. How, when you are supposed to be all things to all people all the time, are you ever meant to relax enough to model the emotional regulation you wish to model for your children? How are you meant to make space to meditate and journal when your child awakens before the sun? And if you do not make time to do so, how can you stop snapping at your children out of anger and chastising yourself for it?",
+          "We’ve all heard the advice: you cannot pour from an empty cup, put on your own oxygen mask first, self-care is important. It’s one thing to want to implement it and another thing to know how to do so.",
         ],
       },
       {
@@ -66,7 +66,7 @@ export const articles: Article[] = [
       {
         heading: "We can spend our scarce free time on true self-care.",
         paragraphs: [
-          "Somewhere in the discourse, self-care has become synonymous with a spa day or with spending money. The reality is that taking care of your own needs is something you already do to some extent, and it doesn’t need to look like a complicated regimen. Taking care of your needs means prioritizing getting consistent sleep and enough sleep, eating enough and eating nutritious food, moving your body–both aerobically and for strength, spending time outdoors, and socializing with people who give you a sense of belonging and community.{{10}}{{11}}{{12}}{{13}} You do not need to do all of these perfectly. Improving any of them will improve your mood and lessen your overwhelm. Do what you can when you can and forgive yourself when you slip. Parenting is a marathon, not a sprint.",
+          "Somewhere in the discourse, self-care has become synonymous with a spa day or with spending money. The reality is that taking care of your own needs is something you already do to some extent, and it doesn’t need to look like a complicated regimen. Taking care of your needs means prioritizing getting consistent sleep and enough sleep, eating enough and eating nutritious food, moving your body—both aerobically and for strength, spending time outdoors, and socializing with people who give you a sense of belonging and community.{{10}}{{11}}{{12}}{{13}} You do not need to do all of these perfectly. Improving any of them will improve your mood and lessen your overwhelm. Do what you can when you can and forgive yourself when you slip. Parenting is a marathon, not a sprint.",
           "In case this reads like another list of to-dos, you should also know one more thing: your trying is already a large step in the right direction. You do not need to be perfect. You just need to be a good enough parent. Most likely, you already are.",
         ],
       },
