@@ -328,7 +328,7 @@ export const faqs = [
   {
     id: "organization-only",
     q: "I have ADHD. Will therapy just be about organization and time management?",
-    a: "No. Executive functioning strategies can be an important part of our work, but ADHD affects far more than productivity. Together, we may explore emotional regulation, self-esteem, perfectionism, relationships, work stress, burnout, and the ways ADHD has shaped how you see yourself. Therapy addresses both the practical and emotional sides of living with ADHD.",
+    a: "No. ADHD is about more than organization and time management. And, you are a whole person, not a diagnosis. We will work with the whole picture, focusing on the goals that are important to you. That can look like dealing with the anxiety, guilt, or hopelessness that sometimes accompany executive dysfunction. It can look like teaching skills and strategies that will help you to start tasks more easily, organize your day, and manage time. It can look like addressing needs apart from ADHD as well.",
   },
   {
     id: "modalities",
