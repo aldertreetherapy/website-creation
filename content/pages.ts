@@ -152,7 +152,7 @@ export const adhdPage: PageContent = {
     { kind: "outOfNetwork" },
   ],
   closing: {
-    heading: "Spend less energy struggling.",
+    heading: "Spend less time struggling.",
     body: "The goal isn’t to become perfectly organized. It’s to have more energy for the life you want. A free consultation is a good place to start.",
   },
   related: [{ label: "Therapy for working parents", href: "/working-parents" }],
