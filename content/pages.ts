@@ -490,9 +490,9 @@ export const insurancePage: PageContent = {
   breadcrumb: "Insurance",
   hero: {
     eyebrow: "Insurance",
-    heading: "Using your out-of-network benefits.",
+    heading: "How to use your out-of-network benefits.",
     lead:
-      "I’m an out-of-network provider and don’t bill insurance directly. Many clients use their out-of-network benefits to offset the cost of therapy, and I’ll help you understand yours before we begin.",
+      "I will provide you with superbills for our sessions that you can submit to insurance. I also have a service to take this on for you and to check your out-of-network benefits before we begin.",
   },
   sections: [
     { kind: "outOfNetwork" },
