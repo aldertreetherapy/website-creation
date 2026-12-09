@@ -379,10 +379,10 @@ export const approachPage: PageContent = {
     },
     {
       kind: "prose",
-      eyebrow: "Strengths-based",
-      heading: "A diagnosis is a tool, not a limitation.",
+      eyebrow: "Clinical tools",
+      heading: "A diagnosis can be a tool and a starting point.",
       paragraphs: [
-        "We work collaboratively to explore whether a diagnosis is helpful for you, so that it serves as a source of insight rather than a label. The focus stays on self-understanding, skill-building, and change that lasts.",
+        "We’ll work collaboratively to determine if a diagnosis fits your symptoms. A diagnosis can provide helpful insight and point us in the right direction for change. But a diagnosis isn’t the whole picture. We’ll address the specific symptoms you are feeling and tailor therapy to change as your concerns change.",
       ],
     },
     {
