@@ -389,7 +389,7 @@ export const approachPage: PageContent = {
       kind: "faq",
       eyebrow: "Questions",
       heading: "Questions about how we’ll work.",
-      ids: ["what-to-expect", "different", "anxiety-depression", "frequency", "fit"],
+      ids: ["what-to-expect", "different", "frequency", "fit"],
     },
   ],
   closing: {
