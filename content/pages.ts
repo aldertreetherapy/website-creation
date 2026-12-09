@@ -365,7 +365,7 @@ export const approachPage: PageContent = {
       eyebrow: "What sessions look like",
       heading: "Individualized and responsive to your needs.",
       paragraphs: [
-        "Each client is different. Some may prefer more executive functioning strategies, some may be going through particularly difficult times, and some may want to do more introspection or a look back at what formed their core beliefs and habits. Together, we’ll discuss what you need and when you need it. As circumstances change, as you reach the goals you had previously set, and as your needs change, therapy will adapt and change, too.",
+        "Each client is different. Some may prefer more executive functioning strategies, some may be going through particularly difficult times, and some may want to do more introspection or look back at what formed their core beliefs and habits. Together, we’ll discuss what you need and when you need it. As circumstances change, as you reach the goals you had previously set, and as your needs change, therapy will adapt and change, too.",
       ],
     },
     {
