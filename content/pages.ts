@@ -336,28 +336,27 @@ export const approachPage: PageContent = {
     {
       kind: "pairs",
       eyebrow: "What I draw on",
-      heading: "Evidence-based methods, tailored to you.",
-      intro: "Rather than following one model, I combine several, depending on your needs, preferences, and goals.",
+      heading: "Evidence-based methods.",
       items: [
         {
           title: "Cognitive Behavioral Therapy (CBT)",
-          body: "Noticing the thoughts and habits that keep you stuck, and testing out more helpful ones.",
+          body: "You logically know your emotions don’t match reality–you catastrophize, your thinking is all-or-nothing, you overgeneralize–but you can’t seem to stop. We’ll work to change your thoughts, actions, and feelings.",
         },
         {
           title: "Acceptance and Commitment Therapy (ACT)",
-          body: "Making room for difficult thoughts and feelings while still acting on what matters to you.",
+          body: "Sometimes your thinking isn’t distorted. Sometimes, the reality just sucks. We’ll work to help you deal with tough times.",
         },
         {
           title: "Motivational Interviewing (MI)",
-          body: "Working through mixed feelings about change, so the next step feels like your choice.",
+          body: "You know change is needed. Whether you are reluctant to change, don’t know where to start, or think you need a push to get going, therapy starts from wherever you are.",
         },
         {
           title: "Solution-Focused Brief Therapy (SFBT)",
-          body: "Starting from what already works in your life and building on it.",
+          body: "Especially if you have ADHD, sometimes you need some short-term wins to help propel you to your long-term goals. You can’t learn to swim while you’re actively drowning. We’ll discuss the rescue first and then we’ll build on that momentum.",
         },
         {
-          title: "Executive functioning strategies",
-          body: "Planning, prioritizing, starting, and following through, with systems built around how your brain works.",
+          title: "Executive Functioning Strategies for ADHD (EF)",
+          body: "You need better strategies and systems to help you prioritize tasks, start tasks, keep focus, reduce distractions, stay organized, manage time, cope with impaired memory (working memory, short-term, and long-term!), resist impulses, and deal with emotional dysregulation.",
         },
       ],
     },
