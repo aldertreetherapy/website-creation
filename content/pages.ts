@@ -504,8 +504,8 @@ export const insurancePage: PageContent = {
     },
   ],
   closing: {
-    heading: "Have questions about your plan?",
-    body: "Bring them to your free consultation, and we’ll go through them together.",
+    heading: "Have questions about using insurance?",
+    body: "I’m happy to walk you through the process during a free consultation.",
   },
 };
 
