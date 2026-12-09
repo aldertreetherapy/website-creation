@@ -330,7 +330,7 @@ export const approachPage: PageContent = {
     eyebrow: "My approach",
     heading: "Empathy and solutions, balanced.",
     lead:
-      "Therapy should meet your needs. That means having a space to vent and receive empathy and validation as well as a partner in finding solutions and strategies to help you meet your goals. My approach is collaborative and practical. We work to identify your strengths, increase your emotional resilience, and reach practical goals.",
+      "Therapy should meet your needs. That means having a space to vent and receive empathy and validation as well as a partner in finding solutions and strategies to help you meet your goals. My approach is collaborative and practical. We work to identify your strengths, increase your emotional resilience, and reach your goals.",
   },
   sections: [
     {
