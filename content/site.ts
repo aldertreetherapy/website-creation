@@ -358,7 +358,7 @@ export const faqs = [
   {
     id: "fit",
     q: "How do I know if we’re a good fit?",
-    a: "Finding the right therapist is an important decision. If you’re looking for a collaborative, practical approach that combines evidence-based therapy with real-world strategies, I’d be happy to schedule a consultation to answer your questions and help you decide whether we’re a good fit.",
+    a: "The best way to tell if we’re a good fit is to have a free consultation and see one another by video to speak. Fit is one of the most important criteria for success in therapy.",
   },
 ] as const;
 
