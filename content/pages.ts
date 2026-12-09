@@ -497,14 +497,6 @@ export const insurancePage: PageContent = {
   sections: [
     { kind: "outOfNetwork" },
     {
-      kind: "prose",
-      eyebrow: "Before your first session",
-      heading: "We’ll sort it out together.",
-      paragraphs: [
-        "Insurance paperwork is one more thing on a long list. During your free consultation, we can talk through your plan, and I can help you verify your out-of-network benefits so you know what to expect before you start.",
-      ],
-    },
-    {
       kind: "faq",
       eyebrow: "Questions",
       heading: "Questions about insurance.",
