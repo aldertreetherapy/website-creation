@@ -371,10 +371,10 @@ export const approachPage: PageContent = {
     {
       kind: "prose",
       eyebrow: "Anxiety and depression",
-      heading: "Often part of the picture.",
+      heading: "When you’re carrying too much, your nervous system knows.",
       paragraphs: [
-        "Anxiety is more than worry. It can look like perfectionism, procrastination, indecision, trouble relaxing, physical tension, irritability, or racing thoughts. For people with ADHD, it can quietly become a coping strategy built on last-minute pressure, overpreparing, and overworking. The goal isn’t to eliminate anxiety. It’s to keep it from running your life.",
-        "Depression is more than sadness. It can feel like numbness, emptiness, exhaustion, self-criticism, or losing joy in things that used to matter. We look at the stressors and patterns behind what you’re feeling, move at a pace that feels manageable, and focus on small, practical steps.",
+        "Anxiety can be your body’s response to acute or chronic stress. It can also be genetic, or a mixture of both. This can look like perfectionism, procrastination, trouble making decisions, physical tension held in your back or neck or chest, irritability, or a negative thought spiral. For people with ADHD, anxiety is often the result of trying to cope without adequate strategies or methods. Our goal is to stop anxiety from taking up so much of your time and energy.",
+        "Depression can look like hopelessness, guilt, feelings of worthlessness, exhaustion, self-criticism, and losing joy or interest in what used to matter to you. Sometimes these symptoms are a result of burnout in a profession or other endeavor, especially when you have ADHD and it feels as though you are already working twice as hard to accomplish half as much as others. We’ll look at what’s underlying these feelings. We’ll also take small steps to help you build momentum for recovery.",
       ],
     },
     {
