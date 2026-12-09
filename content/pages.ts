@@ -363,10 +363,9 @@ export const approachPage: PageContent = {
     {
       kind: "prose",
       eyebrow: "What sessions look like",
-      heading: "Collaborative, individualized, and practical.",
+      heading: "Individualized and responsive to your needs.",
       paragraphs: [
-        "We’ll work together to understand what’s contributing to your current challenges while building skills you can apply in everyday life. Depending on your goals, sessions may include exploring patterns, learning coping strategies, strengthening executive functioning skills, or developing new ways of responding to difficult thoughts and emotions.",
-        "Many clients appreciate having space to process emotions while also leaving with concrete tools they can use between appointments.",
+        "Each client is different. Some may prefer more executive functioning strategies, some may be going through particularly difficult times, and some may want to do more introspection or a look back at what formed their core beliefs and habits. Together, we’ll discuss what you need and when you need it. As circumstances change, as you reach the goals you had previously set, and as your needs change, therapy will adapt and change, too.",
       ],
     },
     {
