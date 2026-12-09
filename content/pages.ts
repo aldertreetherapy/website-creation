@@ -328,9 +328,9 @@ export const approachPage: PageContent = {
   breadcrumb: "Approach",
   hero: {
     eyebrow: "My approach",
-    heading: "Insight and strategy, in the same room.",
+    heading: "Empathy and solutions, balanced.",
     lead:
-      "Some therapy helps you understand yourself. Some gives you tools. Most people need both. My approach is collaborative, strengths-based, and practical: we make sense of what’s happening, then build something you can use between sessions.",
+      "Therapy should meet your needs. That means having a space to vent and receive empathy and validation as well as a partner in finding solutions and strategies to help you meet your goals. My approach is collaborative and practical. We work to identify your strengths, increase your emotional resilience, and reach practical goals.",
   },
   sections: [
     {
