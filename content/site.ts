@@ -308,7 +308,7 @@ export const faqs = [
   {
     id: "anxiety-depression",
     q: "Do you work with anxiety and depression?",
-    a: "Yes. Anxiety and depression often show up alongside ADHD, burnout, and the pressure of balancing work and family, and I work with both. Anxiety can look like perfectionism, procrastination, indecision, or a mind that won’t switch off. Depression can feel like numbness, exhaustion, self-criticism, or losing interest in things that used to matter. Using ACT, CBT, and solution-focused therapy, we look at the stressors and patterns behind what you’re feeling and take small, practical steps at a pace that feels manageable.",
+    a: "Yes. Anxiety and depression are common among my clients. They often show up alongside high pressures, burnout, and perfectionism. Sometimes anxious symptoms are acute and show up only in certain circumstances, like demanding periods during work or family gatherings, and sometimes the anxiety is generalized, always there in the background. For depression as well, many clients have short periods of intense depression and others may have felt the symptoms of depression for years. The treatment is not always the same, but it is important that we do not view these diagnoses as permanent and untouchable. There is always hope for change.",
   },
   {
     id: "what-to-expect",
