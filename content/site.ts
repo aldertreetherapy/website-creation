@@ -323,7 +323,7 @@ export const faqs = [
   {
     id: "only-adhd",
     q: "Do you only work with people who have ADHD?",
-    a: "No. My main areas of focus are working parents and adults with ADHD, and I also work with adults experiencing anxiety, depression, burnout, life transitions, relationship concerns, and chronic pain. Many of these concerns overlap, and therapy is tailored to your experiences and goals.",
+    a: "No. My clients are mainly working professionals–particularly parents–and adults with ADHD. Many high-functioning professionals, including those with ADHD, also have anxiety or depression at different points of their lives. Or, they may struggle with life transitions, chronic illness, caring for elders or children, or managing relationships. All of these are areas of focus for me. Your therapy journey will be tailored to your needs.",
   },
   {
     id: "organization-only",
