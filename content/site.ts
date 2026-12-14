@@ -318,7 +318,7 @@ export const faqs = [
   {
     id: "different",
     q: "How is your approach different?",
-    a: "My approach differs from many therapists’ in several ways. First, you will never feel as though you spend all of session speaking with no meaningful response except a listening ear. Of course, empathy and validation are important, but I believe my clients come to therapy to see meaningful change in their lives in addition to being heard. Second, I draw from evidence-based approaches like cognitive behavioral therapy (CBT), acceptance and commitment therapy (ACT), motivational interviewing (MI), solutions-based brief therapy (SFBT) and also include executive functioning support. Executive functioning support can be critical when ADHD or depression stymie action; building short-term wins can help gain long-term momentum and drive sustainable change.",
+    a: "My approach differs from many therapists’ in several ways. First, you will never feel as though you spend all of session speaking with no meaningful response except a listening ear. Of course, empathy and validation are important, but I believe my clients come to therapy to see meaningful change in their lives in addition to being heard. Second, I draw from evidence-based approaches like cognitive behavioral therapy (CBT), acceptance and commitment therapy (ACT), motivational interviewing (MI), solution-focused brief therapy (SFBT), and also include executive functioning support. Executive functioning support can be critical when ADHD or depression stymie action; building short-term wins can help gain long-term momentum and drive sustainable change.",
   },
   {
     id: "only-adhd",
