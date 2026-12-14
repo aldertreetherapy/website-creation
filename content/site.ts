@@ -333,7 +333,7 @@ export const faqs = [
   {
     id: "modalities",
     q: "What types of therapy do you use?",
-    a: "My work integrates Acceptance and Commitment Therapy (ACT), Cognitive Behavioral Therapy (CBT), Motivational Interviewing (MI), Solution-Focused Brief Therapy (SFBT), and executive functioning skill-building. Rather than following a one-size-fits-all approach, I tailor therapy to your needs, preferences, and goals.",
+    a: "I draw from many evidence-based modalities, including Acceptance and Commitment Therapy (ACT), Cognitive Behavioral Therapy (CBT), Motivational Interviewing (MI), Solution-Focused Brief Therapy (SFBT), and others. I also teach strategies and skills aimed at improving executive functioning. Each client’s needs are different, so I adapt what we use depending on your needs.",
   },
   {
     id: "frequency",
